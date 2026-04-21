@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install version="1.5" type="plugin" group="user" method="upgrade">
+	<name>User - Only Once!</name>
+	<author>INNATO BV</author>
+	<creationDate>Sep 2014</creationDate>
+	<copyright>This plugin is released under the GNU/GPLv3 License</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorUrl>www.innato.nl</authorUrl>
+	<version>1.4.2</version>
+	<description>ONLYONCE_USER_PLUGIN_DESCRIPTION</description>
+	<files>
+		<filename plugin="onlyonce_user">onlyonce_user.php</filename>
+		<folder plugin="onlyonce_user">plg_onlyonce_user/</folder>
+	</files>
+  <languages>
+    <language tag="de-DE">language/de-DE/de-DE.plg_user_onlyonce_user.ini</language>
+    <language tag="en-GB">language/en-GB/en-GB.plg_user_onlyonce_user.ini</language>
+    <language tag="nl-NL">language/nl-NL/nl-NL.plg_user_onlyonce_user.ini</language>
+  </languages>
+
+</install>

@@ -1,0 +1,2 @@
+<?php 
+$body_text_color="#333333";$body_link_color="#4486BA";$header_bg_color="#f5f5f5";$header_text_color="#333";$header_link_color="#333";$header_shadow_color="#000000";$tab_bg_color="#4D4D4D";$tab_text_color="#FFFFFF";$special_bg_color="#C62D2D";$special_text_color="#FFFFFF";$active_bg_color="#4F9BD8";$active_text_color="#FFFFFF";$hover_bg_color="#88B719";$hover_text_color="#FFFFFF";
